@@ -1,1 +1,1 @@
-worker: python -m colde.main
+worker: python -m coldbot.main
